@@ -90,3 +90,9 @@ let words = ["hello", "world", "javascript"];
 let out11 = words.map((x) => x.split('').reverse().join(''))
 console.log(out11);
 
+//12.Find the reverse of every number
+let numbers12 = [123, 456, 789, 120];
+let out12 = numbers12.map((x) => Number(x.toString().split('').reverse().join('')))
+console.log(out12);
+
+//13.
