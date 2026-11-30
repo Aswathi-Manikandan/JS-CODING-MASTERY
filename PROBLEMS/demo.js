@@ -1,21 +1,9 @@
-let arr = [10, 'A', 'C', 11, 5];
-
-function sep(arr) {
-    let num = [];
-    let ch = [];
-
+const arr = [10, 12, 18, 6, 4]
+function func(arr) {
     for (let i = 0; i < arr.length; i++) {
-        if (typeof arr[i] === 'number') {
-            num.push(arr[i]);
-        } else {
-            ch.push(arr[i]);
+        if (arr[i] + arr[i + 1] === 30) {
+            return [arr[i], arr[i + 1]]
         }
     }
-
-    return [num, ch];
 }
-
-let [numbers, characters] = sep(arr);
-
-console.log(numbers);
-console.log(characters);
+console.log(func(arr));
