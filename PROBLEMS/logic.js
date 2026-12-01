@@ -64,6 +64,7 @@ let arr1 = [, , , ,]
 console.log(arr.length);//2
 console.log(arr1.length);//4
 
+console.log([] == ![]); //true
 
 
 

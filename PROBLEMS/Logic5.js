@@ -42,3 +42,20 @@ function func2() {
     )
 }
 console.log(func2()); //{ name: 'aswathi' }
+
+console.log(100 + 100 + '8' + 20); //200820
+
+console.log(100 - 100 - '8' - 20); //-28
+
+let abc = 100
+if (function xyz() { }) {
+    abc = abc - typeof (xyz)
+}
+console.log(abc);
+//NaN
+
+function abc() {
+
+}
+console.log(typeof (abc));//function
+
